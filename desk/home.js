@@ -1,7 +1,7 @@
 const desk = document.getElementById("desk");
 const last = sessionStorage.getItem("from");
 const items = [
-  ...PROJECTS.map((p) => ({ ...p, key: p.id, href: "/desk/project.html?p=" + p.id })),
+  ...PROJECTS.map((p) => ({ ...p, key: p.id, href: "desk/project.html?p=" + p.id })),
   ...LINKS.map((l) => ({ ...l, key: l.title })),
 ];
 

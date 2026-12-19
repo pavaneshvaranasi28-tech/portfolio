@@ -27,7 +27,7 @@ const PROJECTS = [
 //   sections: [["The problem", "..."], ["What I did", "..."], ["What I'd change", "..."]]
 
 const LINKS = [
-  { art: "robot", title: "About", line: "Who I am", href: "/about" },
+  { art: "robot", title: "About", line: "Who I am", href: "about" },
   { art: "clipboard", title: "Résumé", line: "On one page", href: "https://drive.google.com/file/d/15lDEdXrmHkYbQpNkvElrn0W4GZdMw1o4/view?usp=sharing" },
   { art: "mail", title: "Mail", line: "Say hello", href: "mailto:pavaneshvaranasi28@gmail.com" },
 ];

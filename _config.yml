@@ -44,7 +44,7 @@ defaults:
 # Empty on purpose, and stated rather than left out: the GitHub Pages metadata
 # plugin fills an absent baseurl in from the repository, which put /pages/gyanl
 # on the front of every canonical URL in a production build.
-baseurl: ""
+baseurl: "/portfolio"
 
 twitter:
   # Without this the card is the small square thumbnail rather than the

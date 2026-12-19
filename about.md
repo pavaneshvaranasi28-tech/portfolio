@@ -7,7 +7,7 @@ permalink: /about
 
 Hello, my name is Pavanesh Varanasi. I'm a multidisciplinary UI/UX and branding designer based in Karnataka, India, specialising in visual identity for small businesses and startups. I design modern experiences where visual storytelling and functionality exist in perfect balance.
 
-![A photo of me](/assets/thumbs/pavanesh/profile.png)
+![A photo of me](assets/thumbs/pavanesh/profile.png)
 ###### A photo of me
 
 #### Work
