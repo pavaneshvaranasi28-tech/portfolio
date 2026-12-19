@@ -1,0 +1,18 @@
+{%- comment -%}A simple text page in the desk's style, used by About.{%- endcomment -%}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  <link rel="icon" type="image/x-icon" href="{{ '/assets/favicon.ico' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/desk/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+</head>
+<body>
+  <main class="body text">
+    <p><a href="/">← Back to the desk</a></p>
+    <h1>{{ page.title }}</h1>
+    {{ content }}
+  </main>
+</body>
+</html>

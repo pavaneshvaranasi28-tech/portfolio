@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project · Pavanesh Varanasi</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- wait for the built page before the transition from home starts -->
+  <link rel="expect" href="#ready" blocking="render">
+</head>
+<body>
+  <nav class="bar" aria-label="Site">
+    <a class="back" href="/" id="back" aria-label="Back to the desk"></a>
+    <button class="charge" type="button" id="charge" aria-label="Charge the robot"></button>
+  </nav>
+  <main id="page"></main>
+  <script src="data.js"></script>
+  <script src="art.js"></script>
+  <script src="project.js"></script>
+  <div id="ready"></div>
+</body>
+</html>

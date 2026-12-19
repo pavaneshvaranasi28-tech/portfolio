@@ -1,0 +1,31 @@
+{%- comment -%}
+  The home page: a desk of pixel-art objects. It has its own stylesheet (in
+  /desk) and deliberately does not load main.css. The previous home page is
+  still in _layouts/home.html; set `layout: home` in index.md to bring it back.
+{%- endcomment -%}
+<!doctype html>
+<html lang="{{ page.lang | default: site.lang | default: 'en' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  {% feed_meta %}
+  <link rel="icon" type="image/x-icon" href="{{ '/assets/favicon.ico' | relative_url }}">
+  <link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/desk/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+  {%- if jekyll.environment == 'production' and site.google_analytics -%}
+  {%- include google-analytics.html -%}
+  {%- endif -%}
+</head>
+<body>
+  <main class="desk" id="desk">
+    <div class="intro">
+      <h1>Pavanesh Varanasi</h1>
+      <p>UI/UX and branding designer in Karnataka, India, building digital products and visual identities with purpose.</p>
+    </div>
+  </main>
+  <script src="{{ '/desk/data.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+  <script src="{{ '/desk/art.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+  <script src="{{ '/desk/home.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+</body>
+</html>
