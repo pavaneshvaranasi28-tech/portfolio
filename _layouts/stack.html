@@ -1,0 +1,33 @@
+{%- comment -%}
+  The home page: a looping stack of cards. Styles and script are in /stack, the
+  words come from /desk/data.js. The pixel-art desk is still in
+  _layouts/desk.html; set `layout: desk` in index.md to bring it back.
+{%- endcomment -%}
+<!doctype html>
+<html lang="{{ page.lang | default: site.lang | default: 'en' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  {% seo %}
+  {% feed_meta %}
+  <link rel="icon" type="image/x-icon" href="{{ '/assets/favicon.ico' | relative_url }}">
+  <link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/stack/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+  {%- if jekyll.environment == 'production' and site.google_analytics -%}
+  {%- include google-analytics.html -%}
+  {%- endif -%}
+</head>
+<body>
+  <h1 class="sr-only">Pavanesh Varanasi, UI/UX and branding designer</h1>
+  <button class="wordmark" type="button" id="wordmark">pavanesh</button>
+  <main class="stage" id="stage" aria-label="Work. Scroll, drag or use the arrow keys."></main>
+  <nav class="filters" id="filters" aria-label="Filter work"><span class="ind" aria-hidden="true"></span></nav>
+  <noscript>
+    <p class="noscript">UI/UX and branding designer in Karnataka, India.
+      <a href="{{ '/about' | relative_url }}">About</a> ·
+      <a href="mailto:{{ site.email }}">Email</a></p>
+  </noscript>
+  <script src="{{ '/desk/data.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+  <script src="{{ '/stack/app.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+</body>
+</html>
